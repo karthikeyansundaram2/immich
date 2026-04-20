@@ -125,6 +125,8 @@
     "metadata_settings": "Metadata Konfigurazioa",
     "metadata_settings_description": "Kudeatu metadaten konfigurazioa",
     "migration_job": "Migrazio",
+    "oauth_prompt_description": "Prompt parametroa",
+    "oauth_role_claim": "Rol aldarrikapena",
     "oauth_settings": "OAuth",
     "transcoding_acceleration_vaapi": "VAAPI"
   },
